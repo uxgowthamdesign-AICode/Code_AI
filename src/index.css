@@ -1,9 +1,56 @@
 @import 'tailwindcss';
 
+@font-face {
+  font-family: 'SF Pro:Regular';
+  src: url('https://static.figma.com/font/SF-Pro_1') format('woff2');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'SF Pro:Medium';
+  src: url('https://static.figma.com/font/SF-Pro_1') format('woff2');
+  font-style: normal;
+  font-weight: 510;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'SF Pro:Semibold';
+  src: url('https://static.figma.com/font/SF-Pro_1') format('woff2');
+  font-style: normal;
+  font-weight: 590;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'SF Pro:Bold';
+  src: url('https://static.figma.com/font/SF-Pro_1') format('woff2');
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+@theme {
+  --font-regular: 'SF Pro:Regular', system-ui, sans-serif;
+  --font-medium-face: 'SF Pro:Medium', system-ui, sans-serif;
+  --font-semibold-face: 'SF Pro:Semibold', system-ui, sans-serif;
+  --font-bold-face: 'SF Pro:Bold', system-ui, sans-serif;
+  --color-ink: #201a30;
+  --color-muted: #625b70;
+  --color-violet-ink: #5728ba;
+  --color-rule: #dfd9e8;
+}
+
 @layer base {
   html {
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    font-variation-settings: 'wdth' 100;
   }
 
   :where(a, button, input, select, textarea, summary, [role='button'], [role='tab']):focus-visible {
